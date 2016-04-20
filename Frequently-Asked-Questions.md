@@ -28,6 +28,9 @@ KCV will never do that as that requires changing the data received from the serv
 #### KCV shows ships being constructed as “???”.
 This is the default. Tick the **Reveal ship names** checkbox in the **Shipyard** tab to see the names.
 
+#### My PC crashed and now KCV will not start.
+Navigate to `%AppData%\..\Local` and delete the folder named `Smooth_and_Flat`; it contains ClickOnce run-time configuration data (note the underscores; `Smooth and Flat` is different and contains KCV settings and downloaded translation files).
+
 #### Is there a way to reload the game without going to **Settings** → **Browser**?
 **Press F5** just like you do in your favourite web browser. **(Not supported in 4.x right now.)**
 
